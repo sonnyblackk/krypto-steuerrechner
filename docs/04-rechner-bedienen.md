@@ -2,27 +2,29 @@
 
 Der Rechner ist eine einzelne Webseite. Er läuft online über GitHub Pages oder offline: `index.html` herunterladen und doppelklicken. Deine Daten verlassen dabei nie den Browser.
 
+Die Leiste unter dem Kopf springt direkt zu den Abschnitten (Import, Einstellungen, Manuelle Angaben, Bestände, Abgleich, Simulator, Vorgänge, Ausfüllhilfe, Berichte). Rechts steht immer das aktuelle Ergebnis.
+
 ## 1. Daten hineinziehen
 
-Alle CSV-Dateien gleichzeitig in das Feld „Exporte der Börsen“ ziehen. Der Rechner erkennt anhand von Dateiname und Spalten:
+Alle CSV- oder ZIP-Dateien gleichzeitig in das eine Feld „Exporte der Börsen“ ziehen oder über „Dateien auswählen“ öffnen. Der Rechner erkennt anhand von Dateiname und Inhalt:
 
 | Dateiart | Erkennung |
 |---|---|
 | Spot-Trades | Standard |
 | Futures-Ergebnisse | „pnl“, „futures“, „position“ im Namen oder in den Spalten |
-| Ein- und Auszahlungen | „deposit“, „withdraw“, „einzahl“, „auszahl“ im Namen |
+| Ein- und Auszahlungen | „deposit“, „withdraw“, „einzahl“, „auszahl“ oder „dw“ im Namen, eine TxID-Spalte, oder Zeilen mit Deposit/Withdrawal ohne Preis-Spalte |
 
 Bei jeder Datei kurz prüfen:
 - Stimmt die **Art** (Spot, Futures, Ein-/Auszahlungen)?
 - Stimmt die **Börse**?
-- Sind die **Spalten** richtig zugeordnet (Datum, Paar, Richtung, Preis, Menge, Gebühr)?
+- Sind die **Spalten** richtig zugeordnet (Datum, Paar, Richtung, Preis, Menge, Gebühr)? Die Zuordnung steht eingeklappt unter „Spalten prüfen · x von y zugeordnet“. Fehlt eine Pflichtspalte, ist der Bereich geöffnet und rot markiert.
 
 Den Ordner `Zur Kontrolle (nicht importieren)` aus dem Mac-Export **nicht** hineinziehen.
 
 ## 2. Einstellungen
 
-- **Land** oben rechts: Österreich oder Deutschland
-- **Steuerjahr**
+- **Land** und **Steuerjahr** stehen im Kopf der Seite
+- „Erweiterte Annahmen“ und „EUR/USD-Kurse“ sind eingeklappt und öffnen sich per Klick
 - **Bestände je Börse getrennt** (empfohlen, entspricht der Rechtslage in beiden Ländern)
 - **Euro-Kurse**: Für Paare gegen USDT oder USDC braucht der Rechner den EUR/USD-Kurs. Die Monatsdurchschnitte 2024 bis 2026 sind vorausgefüllt (amtliche Umsatzsteuer-Umrechnungskurse des deutschen BMF, entsprechen den EZB-Monatsdurchschnitten). Reichen deine Daten weiter zurück, für diese Jahre Kurse eintragen, sonst rechnet der Rechner mit 1,10 und warnt. Für genauere Werte Tageskurse eintragen.
 - Österreich: **Grenzsteuersatz** für Futures (Tarif)
@@ -98,4 +100,8 @@ Der Button öffnet den Druckdialog des Browsers. Dort „Als PDF sichern“ wäh
 
 ## Wo die Daten gespeichert sind
 
-Einstellungen und manuelle Eingaben speichert der Browser lokal (localStorage). Die hochgeladenen CSV-Dateien werden nicht gespeichert und müssen nach einem Neuladen erneut hineingezogen werden. „Zurücksetzen“ löscht alles.
+Einstellungen und manuelle Eingaben speichert der Browser lokal (localStorage). Die hochgeladenen CSV-Dateien werden nicht gespeichert und müssen nach einem Neuladen erneut hineingezogen werden. „Zurücksetzen“ löscht alles und braucht dafür einen zweiten Klick innerhalb von 4 Sekunden.
+
+## Zahlen eingeben
+
+In der deutschen Oberfläche gilt das Komma als Dezimalzeichen und der Punkt als Tausendertrennzeichen (`1.000,5` = tausend Komma fünf, `1.000` = tausend). In der englischen Oberfläche umgekehrt (`1,000.5`). Ausnahme sind Kurs- und Prozentfelder, dort ist `1.085` immer 1,085. Nach dem Verlassen eines Feldes zeigt der Rechner den gelesenen Wert an, so fallen Tippfehler sofort auf.

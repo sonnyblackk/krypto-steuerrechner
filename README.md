@@ -35,7 +35,7 @@ Außerdem:
 
 ### Weg 1: Datenexport der Börse hineinziehen (einfachster Weg)
 
-1. Bei deiner Börse den Datenexport für das Steuerjahr anfordern. Im Rechner gibt es für **Bitget, OKX und Bybit** eine Schritt-für-Schritt-Anleitung (Buttons über dem Upload-Feld).
+1. Bei deiner Börse den Datenexport für das Steuerjahr anfordern. Im Rechner gibt es für **Bitget, OKX und Bybit** eine Schritt-für-Schritt-Anleitung (Buttons über dem Feld „Exporte der Börsen“).
 2. Die heruntergeladene **ZIP-Datei unverändert** in den Rechner ziehen.
 3. Fertig. Der Rechner erkennt Bitget- und OKX-Rohexporte selbst, rechnet Zeitzonen um, fasst Buchungszeilen zu Trades zusammen, rechnet Bonusguthaben bei Bitget-Futures heraus und überspringt Dateien, die nicht gebraucht werden. Danach den Bestandsabgleich ansehen.
 
