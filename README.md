@@ -8,6 +8,8 @@ Kostenloser, quelloffener Rechner für die Steuer auf Krypto-Gewinne. Er wertet 
 
 **Zum Rechner:** https://sonnyblackk.github.io/krypto-steuerrechner/
 
+**Stand: Beta.** Geprüft an Testfällen, noch nicht breit mit echten Börsendaten. Ergebnisse bitte gegenprüfen, vor allem den Bestandsabgleich im Bericht. Nicht abgedeckt: DeFi, NFTs, Altbestand vor 1. März 2021 (Österreich).
+
 ---
 
 ## Was der Rechner kann
@@ -69,6 +71,7 @@ Im Ordner `referenzfall/` liegt ein erfundener Datensatz mit vorab von Hand bere
 
 - **Nur Schlüssel mit Leserechten verwenden.** Handel und Auszahlung immer deaktiviert lassen. Ein Leseschlüssel kann im schlimmsten Fall deine Historie zeigen, aber kein Geld bewegen.
 - **Secret und Passphrase nie weitergeben**, auch nicht in Gruppen oder an „Support“. Niemand aus diesem Projekt wird danach fragen.
+- **Kein Kontakt per Direktnachricht.** Ich schreibe niemanden privat an und biete keinen Support per Direktnachricht, weder in Telegram noch anderswo. Wer sich als Entwickler ausgibt und Hilfe oder Schlüssel anbietet oder verlangt, ist ein Betrüger. Fehler bitte nur als [Issue](../../issues) melden.
 - **Programm nur von dieser Seite laden.** Dateien, die in Chats weitergeleitet werden, können verändert sein. Prüfe die Prüfsumme: [Sicherheit](SICHERHEIT.md)
 - Der Code ist offen. Du kannst `Krypto-Export.command`, `Krypto-Export-Windows.bat`, `Krypto-Export-Linux.sh` und `krypto_api_export.py` mit einem Texteditor öffnen und nachlesen, was sie tun: Sie sprechen nur mit der Börse, die du auswählst, und speichern CSV-Dateien in deinem Download-Ordner.
 

@@ -8,6 +8,8 @@ Free, open-source calculator for tax on crypto gains under **Austrian and German
 
 **Open the calculator:** https://sonnyblackk.github.io/krypto-steuerrechner/ (switch to English with **EN** at the top right)
 
+**Status: beta.** Tested with test cases, not yet widely with real exchange data. Please cross-check the results, especially the holdings reconciliation in the report. Not covered: DeFi, NFTs, holdings acquired before 1 March 2021 (Austria).
+
 ## What it does
 
 | | Austria | Germany |
@@ -36,6 +38,7 @@ Detailed guides are in German in [`docs/`](docs/). Browser translation works wel
 
 - Read-only API keys only. Never enable trading or withdrawals.
 - Never share your secret or passphrase, not even with "support".
+- **No contact by direct message.** I never message anyone privately and offer no support by DM, on Telegram or anywhere else. Anyone claiming to be the developer and offering or asking for help or keys is a scammer. Report bugs only as an [issue](../../issues).
 - Download only from this repository's release page and compare the SHA-256 checksum: [SICHERHEIT.md](SICHERHEIT.md).
 - The code is open: every file can be read in a text editor.
 
