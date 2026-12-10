@@ -8,7 +8,7 @@
 | Speichert Schlüssel | nein | nein, sie leben nur während des Abrufs im Arbeitsspeicher |
 | Sendet Daten an Dritte | nein | nein |
 | Schreibt Dateien | nein | CSV-Dateien in den gewählten Ordner |
-| Speichert im Browser | Einstellungen und deine Eingaben (Anfangsbestände, Einnahmen, Transfers, Anschaffungskosten für Einzahlungen) sowie ausgeschlossene Zeilen mit ihrem Zeileninhalt. Die importierten Dateien selbst nicht. Löschen mit „Zurücksetzen“ oder über die Browserdaten. | nichts |
+| Speichert im Browser | Einstellungen und deine Eingaben (Anfangsbestände, Einnahmen, Transfers, Anschaffungskosten für Einzahlungen), **Name und Steuernummer für die Berichte**, sowie ausgeschlossene Zeilen mit ihrem Zeileninhalt. Auf einem fremden oder geteilten Computer nach dem Drucken „Zurücksetzen“ klicken oder die Felder leeren. Die importierten Dateien selbst nicht. Löschen mit „Zurücksetzen“ oder über die Browserdaten. | nichts |
 
 Der Code ist vollständig in diesem Repository und kann mit jedem Texteditor gelesen werden.
 

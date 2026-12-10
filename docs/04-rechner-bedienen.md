@@ -93,10 +93,12 @@ In Schritt 3 („Bestände, Einnahmen, Transfers“) erfasst du von Hand:
 ## 5. PDF
 
 Unten bei „Berichte als PDF“ gibt es zwei PDFs:
-- **Steuerbericht** mit allen Vorgängen und Rechenregeln
-- **Mittelherkunftsnachweis** für Bank oder Notar: Euro-Einzahlungen, Käufe, Verkäufe, Auszahlungen, Bestände
+- **Steuerbericht** als Beilage zur Einkommensteuererklärung (Querformat): Grundlagen, nummerierte Quelldateien, Ergebnis, Ausfüllhilfe, jede Veräußerung mit Uhrzeit, EUR/USD-Kurs und Quelle, in Deutschland je Anschaffungslos mit Anschaffungsdatum und Haltedauer, Futures, Bestände zu Beginn und am Ende, steuerneutrale Vorgänge, Rechenregeln. Summenzeilen unter jeder Tabelle.
+- **Mittelherkunftsnachweis** für Bank oder Notar: Euro-Einzahlungen, Käufe, Verkäufe, Auszahlungen, Bestände. Decken die Euro-Einzahlungen die Käufe nicht, weist ein Kasten auf die Lücke hin.
 
-Der Button öffnet den Druckdialog des Browsers. Dort „Als PDF sichern“ wählen.
+**Name** und **Steuernummer** (optional) trägst du über den Buttons ein. Der Name erscheint in beiden Berichten, die Steuernummer nur im Steuerbericht. Leer gelassen, druckt der Bericht eine Linie zum Ausfüllen von Hand. Beides bleibt nur in diesem Browser gespeichert. Vor Ende des Steuerjahres trägt der Bericht den Vermerk „Vorläufig“.
+
+Der Button öffnet den Druckdialog des Browsers. Dort „Als PDF sichern“ wählen. Querformat und Seitenzahlen sind in Chrome und Edge geprüft, in Firefox oder Safari im Druckdialog gegebenenfalls Querformat selbst wählen.
 
 ## Wo die Daten gespeichert sind
 
