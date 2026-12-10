@@ -4,7 +4,7 @@
 
 Kostenloser, quelloffener Rechner für die Steuer auf Krypto-Gewinne. Er wertet die Exporte von **Bybit, OKX und Bitget** aus (Binance, Kraken, KuCoin und Gate als Beta über die API): Spot-Trades, Futures-Ergebnisse sowie Ein- und Auszahlungen. Alles läuft lokal auf deinem Gerät. Es gibt keinen Server, kein Konto und keine Datenweitergabe.
 
-> **Keine Steuerberatung.** Der Rechner ist eine Hilfe zur Vorbereitung. Prüfe die Ergebnisse und frag bei Unklarheiten eine Steuerberaterin oder einen Steuerberater. Nutzung auf eigene Verantwortung, ohne Gewähr.
+> **Keine Steuerberatung.** Der Rechner ist eine Hilfe zur Vorbereitung. Prüfe die Ergebnisse und frag bei Unklarheiten eine Steuerberaterin oder einen Steuerberater. Nutzung auf eigene Verantwortung, ohne Gewähr. Details unter [Haftungsausschluss](#haftungsausschluss).
 
 **Zum Rechner:** https://sonnyblackk.github.io/krypto-steuerrechner/
 
@@ -85,7 +85,7 @@ Im Ordner `referenzfall/` liegt ein erfundener Datensatz mit vorab von Hand bere
 
 Fehler gefunden? Bitte als [Issue](../../issues) melden, mit der Ausgabe aus dem Terminal. **Schlüssel, Secret und Passphrase dabei immer entfernen.**
 
-Support gibt es nicht. Das Projekt wird in der Freizeit gepflegt.
+Support gibt es nicht. Das Projekt wird in der Freizeit gepflegt. Fragen zu deinem eigenen Steuerfall kann ich nicht beantworten, dafür ist eine Steuerberatung zuständig.
 
 ---
 
@@ -106,8 +106,18 @@ Verwendete Bibliothek: [ccxt](https://github.com/ccxt/ccxt) (MIT-Lizenz) für di
 
 ## Unterstützen
 
-Das Projekt ist kostenlos. Wer es freiwillig unterstützen möchte: [ko-fi.com/sonyblackk](https://ko-fi.com/sonyblackk) oder oben der Button **Sponsor**.
+Das Projekt ist kostenlos. Wer es freiwillig unterstützen möchte: [ko-fi.com/sonyblackk](https://ko-fi.com/sonyblackk) oder oben der Button **Sponsor**. Eine Spende ist ein Trinkgeld ohne Gegenleistung: Sie begründet keinen Anspruch auf Support, Beratung, Fehlerbehebung oder neue Funktionen.
+
+## Haftungsausschluss
+
+Der Krypto-Steuerrechner und das Programm Krypto-Export werden unentgeltlich und ohne Gewähr zur Verfügung gestellt.
+
+- **Keine Steuerberatung.** Das Programm ist ein allgemeines Rechenwerkzeug. Es ersetzt keine Steuerberatung und berät nicht im Einzelfall. Auch Hinweise in Issues, Diskussionen oder Chatgruppen sind keine Beratung zu deinem Steuerfall.
+- **Eigene Prüfung.** Ergebnisse, Ausfüllhilfe und Berichte vor dem Einreichen selbst prüfen oder von einer Steuerberatung prüfen lassen. Die Verantwortung für die Steuererklärung trägt, wer sie abgibt.
+- **Vollständigkeit.** Das Ergebnis ist nur so gut wie die importierten Daten. Fehlende oder doppelte Exporte, falsche Kurse oder geänderte Rechtslage können zu falschen Werten führen. Was nicht abgebildet ist, steht in den Rechenregeln.
+- **Haftung.** Eine Haftung besteht nur für Vorsatz und grobe Fahrlässigkeit, soweit gesetzlich zulässig.
+- **Bekannte Fehler** werden im Repository veröffentlicht und, sobald möglich, behoben.
 
 ## Lizenz
 
-GPL-3.0, siehe [LICENSE](LICENSE). Du darfst das Programm nutzen, verändern und weitergeben. Wer eine veränderte Version weitergibt, muss deren Quellcode ebenfalls offenlegen. Es gibt keine Gewährleistung und keine Haftung.
+GPL-3.0, siehe [LICENSE](LICENSE). Du darfst das Programm nutzen, verändern und weitergeben. Wer eine veränderte Version weitergibt, muss deren Quellcode ebenfalls offenlegen. Es gibt keine Gewährleistung; zur Haftung siehe [Haftungsausschluss](#haftungsausschluss).

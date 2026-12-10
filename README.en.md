@@ -4,7 +4,7 @@
 
 Free, open-source calculator for tax on crypto gains under **Austrian and German tax law**. It reads the exports of **Bybit, OKX, Bitget and BingX** (Binance, Kraken, KuCoin and Gate as beta via the API): spot trades, futures results, deposits and withdrawals. Everything runs locally on your device. There is no server, no account and no data sharing.
 
-> **Not tax advice.** The calculator helps you prepare. Check the results and ask a tax adviser if in doubt. Use at your own risk, without warranty. It only covers Austria and Germany; other countries' rules are not implemented.
+> **Not tax advice.** The calculator helps you prepare. Check the results and ask a tax adviser if in doubt. Use at your own risk, without warranty. See [Disclaimer](#disclaimer). It only covers Austria and Germany; other countries' rules are not implemented.
 
 **Open the calculator:** https://sonnyblackk.github.io/krypto-steuerrechner/ (switch to English with **EN** at the top right)
 
@@ -41,7 +41,17 @@ Detailed guides are in German in [`docs/`](docs/). Browser translation works wel
 
 ## Support
 
-The project is free. If you want to support it voluntarily: [ko-fi.com/sonyblackk](https://ko-fi.com/sonyblackk).
+The project is free. If you want to support it voluntarily: [ko-fi.com/sonyblackk](https://ko-fi.com/sonyblackk). A donation is a tip with nothing in return: it gives no claim to support, advice, bug fixes or new features. Questions about your own tax case belong with a tax adviser.
+
+## Disclaimer
+
+The Crypto Tax Calculator and the Krypto-Export program are provided free of charge and without warranty.
+
+- **Not tax advice.** The program is a general calculation tool. It does not replace tax advice and gives no advice on individual cases. Comments in issues, discussions or chat groups are not advice on your tax case either.
+- **Check it yourself.** Check results, filling aid and reports yourself before filing, or have them checked by a tax adviser. Whoever files the return is responsible for it.
+- **Completeness.** The result is only as good as the imported data. Missing or duplicate exports, wrong rates or changed law can lead to wrong figures. What is not covered is listed in the calculation rules.
+- **Liability.** Liability exists only for intent and gross negligence, as far as the law allows.
+- **Known bugs** are published in the repository and fixed as soon as possible.
 
 ## Licence
 
