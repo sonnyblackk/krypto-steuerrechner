@@ -1,0 +1,48 @@
+# Crypto Tax Calculator for Austria and Germany
+
+[Deutsche Version](README.md)
+
+Free, open-source calculator for tax on crypto gains under **Austrian and German tax law**. It reads the exports of **Bybit, OKX, Bitget and BingX** (Binance, Kraken, KuCoin and Gate as beta via the API): spot trades, futures results, deposits and withdrawals. Everything runs locally on your device. There is no server, no account and no data sharing.
+
+> **Not tax advice.** The calculator helps you prepare. Check the results and ask a tax adviser if in doubt. Use at your own risk, without warranty. It only covers Austria and Germany; other countries' rules are not implemented.
+
+**Open the calculator:** https://sonnyblackk.github.io/krypto-steuerrechner/ (switch to English with **EN** at the top right)
+
+## What it does
+
+| | Austria | Germany |
+|---|---|---|
+| Method | moving average price per coin and wallet | FIFO per wallet |
+| Crypto gains against euros | 27.5 % special rate | § 23 EStG, tax-free after 1 year holding, exemption limit 1,000 € |
+| Crypto-to-crypto swap | tax-neutral | taxable, holding period restarts |
+| Futures and perpetuals | progressive rate, code 857, not offset against crypto losses | forward transactions, 25 % plus solidarity surcharge and church tax if applicable |
+| Staking and rewards | current income | § 22 No. 3, exemption limit 256 € |
+| Filling aid | Beilage E1kv codes 174, 176, 857 | Anlage SO, Anlage KAP |
+
+Also: automatic detection of raw Bitget, OKX and BingX exports (also as ZIP), automatic transfer detection between exchanges, holdings reconciliation, holding-period tracker, sale simulator, tax report and **proof of source of funds** as PDF.
+
+## Quick start
+
+1. **Data export (easiest):** request the data export from your exchange and drag the downloaded ZIP file into the calculator unchanged. The guide buttons in the calculator show where to find it for each exchange.
+2. **API (Mac):** download `Krypto-Export-Mac.zip` from [Releases](../../releases/latest), unzip, open `Krypto-Export.command`.
+3. **API (Windows):** install Python 3.9+ from python.org (tick "Add python.exe to PATH"), download and unzip `Krypto-Export-Windows.zip`, double-click `Krypto-Export-Windows.bat`.
+4. **API (Linux):** download and unzip `Krypto-Export-Linux.zip`, run `bash Krypto-Export-Linux.sh`.
+
+The API launchers ask in English if your system language is not German. Use an API key with **read-only permissions**. The CSV files land in your Downloads folder; drag them into the calculator.
+
+Detailed guides are in German in [`docs/`](docs/). Browser translation works well for them.
+
+## Security
+
+- Read-only API keys only. Never enable trading or withdrawals.
+- Never share your secret or passphrase, not even with "support".
+- Download only from this repository's release page and compare the SHA-256 checksum: [SICHERHEIT.md](SICHERHEIT.md).
+- The code is open: every file can be read in a text editor.
+
+## Support
+
+The project is free. If you want to support it voluntarily: [ko-fi.com/sonyblackk](https://ko-fi.com/sonyblackk).
+
+## Licence
+
+GPL-3.0. Free to use; changes must stay open source.

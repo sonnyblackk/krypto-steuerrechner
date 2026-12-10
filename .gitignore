@@ -1,0 +1,7 @@
+# Eigene Börsendaten nie ins Repository hochladen
+*.csv
+*.pdf
+Krypto-Export-*/
+__pycache__/
+.DS_Store
+!referenzfall/*.csv
