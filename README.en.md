@@ -56,6 +56,10 @@ The Crypto Tax Calculator and the Krypto-Export program are provided free of cha
 - **Liability.** Liability exists only for intent and gross negligence, as far as the law allows.
 - **Known bugs** are published in the repository and fixed as soon as possible.
 
+## Legal notice and privacy
+
+Legal notice (Section 25 Austrian Media Act), disclaimer and privacy policy: [Legal notice & privacy](https://sonnyblackk.github.io/krypto-steuerrechner/offenlegung.html)
+
 ## Licence
 
 GPL-3.0. Free to use; changes must stay open source.

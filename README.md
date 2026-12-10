@@ -121,6 +121,10 @@ Der Krypto-Steuerrechner und das Programm Krypto-Export werden unentgeltlich und
 - **Haftung.** Eine Haftung besteht nur für Vorsatz und grobe Fahrlässigkeit, soweit gesetzlich zulässig.
 - **Bekannte Fehler** werden im Repository veröffentlicht und, sobald möglich, behoben.
 
+## Offenlegung und Datenschutz
+
+Offenlegung gemäß § 25 Mediengesetz, Haftungsausschluss und Datenschutzerklärung: [Offenlegung & Datenschutz](https://sonnyblackk.github.io/krypto-steuerrechner/offenlegung.html)
+
 ## Lizenz
 
 GPL-3.0, siehe [LICENSE](LICENSE). Du darfst das Programm nutzen, verändern und weitergeben. Wer eine veränderte Version weitergibt, muss deren Quellcode ebenfalls offenlegen. Es gibt keine Gewährleistung; zur Haftung siehe [Haftungsausschluss](#haftungsausschluss).
