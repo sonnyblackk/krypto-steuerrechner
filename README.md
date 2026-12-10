@@ -28,7 +28,8 @@ Außerdem:
 - automatische Erkennung von Transfers zwischen Börsen und von Umwegen über die eigene Wallet
 - Bestandsabgleich mit deinen echten Kontoständen
 - Haltefrist-Tracker und Verkaufssimulator
-- Steuerbericht und **Mittelherkunftsnachweis für die Bank** als PDF
+- Steuerbericht und **Mittelherkunftsnachweis für die Bank** als PDF, in Deutschland zusätzlich ein **Bestandsnachweis zum Stichtag** mit allen offenen Anschaffungslosen
+- eigener Modus nur für den Mittelherkunftsnachweis, ohne Steuereinstellungen: [sonnyblackk.github.io/krypto-steuerrechner/#mh](https://sonnyblackk.github.io/krypto-steuerrechner/#mh)
 - Oberfläche, Berichte und CSV wahlweise auf Deutsch oder Englisch (Umschalter DE/EN)
 
 ---

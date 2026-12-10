@@ -21,7 +21,7 @@ Free, open-source calculator for tax on crypto gains under **Austrian and German
 | Staking and rewards | current income | § 22 No. 3, exemption limit 256 € |
 | Filling aid | Beilage E1kv codes 174, 176, 857 | Anlage SO, Anlage KAP |
 
-Also: automatic detection of raw Bitget, OKX and BingX exports (also as ZIP), automatic transfer detection between exchanges, holdings reconciliation, holding-period tracker, sale simulator, tax report and **proof of source of funds** as PDF.
+Also: automatic detection of raw Bitget, OKX and BingX exports (also as ZIP), automatic transfer detection between exchanges, holdings reconciliation, holding-period tracker, sale simulator, tax report and **proof of source of funds** as PDF, plus a **holdings statement at a chosen date** with all open acquisition lots for Germany. A separate mode for the proof of source of funds only, without tax settings: [sonnyblackk.github.io/krypto-steuerrechner/#mh](https://sonnyblackk.github.io/krypto-steuerrechner/#mh).
 
 ## Quick start
 
