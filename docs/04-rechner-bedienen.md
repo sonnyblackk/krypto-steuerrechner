@@ -93,10 +93,12 @@ In Schritt 3 („Bestände, Einnahmen, Transfers“) erfasst du von Hand:
 ## 5. PDF
 
 Unten bei „Berichte als PDF“ gibt es zwei PDFs:
-- **Steuerbericht** als Beilage zur Einkommensteuererklärung (Querformat): Grundlagen, nummerierte Quelldateien, Ergebnis, Ausfüllhilfe, jede Veräußerung mit Uhrzeit, EUR/USD-Kurs und Quelle, in Deutschland je Anschaffungslos mit Anschaffungsdatum und Haltedauer, Futures, Bestände zu Beginn und am Ende, steuerneutrale Vorgänge, Rechenregeln. Summenzeilen unter jeder Tabelle.
+- **Steuerbericht** als Beilage zur Einkommensteuererklärung (Querformat): Grundlagen, nummerierte Quelldateien, Ergebnis, Ausfüllhilfe, jede Veräußerung mit Uhrzeit, EUR/USD-Kurs und Quelle, in Deutschland je Anschaffungslos mit Anschaffungsdatum und Haltedauer, Futures, Bestände zu Beginn und am Ende, steuerneutrale Vorgänge, Rechenregeln. Summenzeilen unter jeder Tabelle. Dazu der Bestandsabgleich (berechnet, laut Börse, Differenz) und in der Quellenliste die SHA-256-Prüfsumme jeder importierten Datei, damit belegbar ist, welche Rohdaten zugrunde liegen.
 - **Mittelherkunftsnachweis** für Bank oder Notar: Euro-Einzahlungen, Käufe, Verkäufe, Auszahlungen, Bestände. Decken die Euro-Einzahlungen die Käufe nicht, weist ein Kasten auf die Lücke hin.
 
-**Name** und **Steuernummer** (optional) trägst du über den Buttons ein. Der Name erscheint in beiden Berichten, die Steuernummer nur im Steuerbericht. Leer gelassen, druckt der Bericht eine Linie zum Ausfüllen von Hand. Beides bleibt nur in diesem Browser gespeichert. Vor Ende des Steuerjahres trägt der Bericht den Vermerk „Vorläufig“.
+**Name** und **Steuernummer** (optional) trägst du über den Buttons ein. Der Name erscheint in beiden Berichten, die Steuernummer nur im Steuerbericht. Leer gelassen, druckt der Bericht eine Linie zum Ausfüllen von Hand. Beides bleibt nur in diesem Browser gespeichert. Vor Ende des Steuerjahres trägt der Bericht den Vermerk „Vorläufig“. Offene Warnungen, die das Ergebnis verändern, stehen als „Unvollständig“ im Kopf, ebenso ein fehlender, unvollständiger oder abweichender Bestandsabgleich.
+
+Beim Seitenwechsel bleiben kleine Tabellen geschlossen auf einer Seite. Lange Tabellen brechen zwischen zwei Zeilen um und wiederholen die Kopfzeile, Summenzeilen bleiben bei der letzten Datenzeile.
 
 Der Button öffnet den Druckdialog des Browsers. Dort „Als PDF sichern“ wählen. Querformat und Seitenzahlen sind in Chrome und Edge geprüft, in Firefox oder Safari im Druckdialog gegebenenfalls Querformat selbst wählen.
 
