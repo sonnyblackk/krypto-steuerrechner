@@ -110,7 +110,7 @@ Verwendete Bibliothek: [ccxt](https://github.com/ccxt/ccxt) (MIT-Lizenz) für di
 
 ## Unterstützen
 
-Das Projekt ist kostenlos. Wer es freiwillig unterstützen möchte: [ko-fi.com/sonyblackk](https://ko-fi.com/sonyblackk) oder oben der Button **Sponsor**. Eine Spende ist ein Trinkgeld ohne Gegenleistung: Sie begründet keinen Anspruch auf Support, Beratung, Fehlerbehebung oder neue Funktionen.
+Das Projekt ist kostenlos. Wer es freiwillig unterstützen möchte: [ko-fi.com/sonnyblackk](https://ko-fi.com/sonnyblackk) oder oben der Button **Sponsor**. Eine Spende ist ein Trinkgeld ohne Gegenleistung: Sie begründet keinen Anspruch auf Support, Beratung, Fehlerbehebung oder neue Funktionen.
 
 ## Haftungsausschluss
 

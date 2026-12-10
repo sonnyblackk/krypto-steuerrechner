@@ -44,7 +44,7 @@ Detailed guides are in German in [`docs/`](docs/). Browser translation works wel
 
 ## Support
 
-The project is free. If you want to support it voluntarily: [ko-fi.com/sonyblackk](https://ko-fi.com/sonyblackk). A donation is a tip with nothing in return: it gives no claim to support, advice, bug fixes or new features. Questions about your own tax case belong with a tax adviser.
+The project is free. If you want to support it voluntarily: [ko-fi.com/sonnyblackk](https://ko-fi.com/sonnyblackk). A donation is a tip with nothing in return: it gives no claim to support, advice, bug fixes or new features. Questions about your own tax case belong with a tax adviser.
 
 ## Disclaimer
 
