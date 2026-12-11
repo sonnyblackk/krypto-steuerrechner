@@ -2,7 +2,7 @@
 
 [Deutsche Version](README.md)
 
-Free, open-source calculator for tax on crypto gains under **Austrian and German tax law**. It reads the exports of **Bybit, OKX, Bitget and BingX** (Binance, Kraken, KuCoin and Gate as beta via the API): spot trades, futures results, deposits and withdrawals. Everything runs locally on your device. There is no server, no account and no data sharing.
+Free, open-source calculator for tax on crypto gains under **Austrian and German tax law**. It reads the exports of **Bybit, OKX, Bitget and BingX** (Binance, Kraken, KuCoin and Gate as beta via the API): spot trades, futures results, deposits and withdrawals. Everything runs locally on your device. There is no server, no account and no data sharing. I built this tool for myself. If you're cooking for one, you might as well set the table for more.
 
 > **Not tax advice.** The calculator helps you prepare. Check the results and ask a tax adviser if in doubt. Use at your own risk, without warranty. See [Disclaimer](#disclaimer). It only covers Austria and Germany; other countries' rules are not implemented.
 
