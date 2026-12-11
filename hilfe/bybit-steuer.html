@@ -38,7 +38,7 @@ a{color:var(--ink)}
 <p class="mut"><a href="../">← Zum Rechner</a> · <a href="./">Alle Hilfeseiten</a></p>
 <h1>Bybit-Steuer: Spot und Futures auswerten (Österreich und Deutschland)</h1>
 <p class="mut">Krypto-Steuerrechner Österreich und Deutschland · Stand 11.12.2026</p>
-<p class="lead">Bybit liefert keinen fertigen Steuerbericht für Österreich oder Deutschland. Mit dem kostenlosen Krypto-Steuerrechner wertest du Spot-Trades, Futures und Ein- und Auszahlungen selbst aus, lokal in deinem Browser.</p>
+<p class="lead">Mit dem kostenlosen Krypto-Steuerrechner wertest du Spot-Trades, Futures und Ein- und Auszahlungen selbst aus, lokal in deinem Browser.</p>
 <h2>Daten von Bybit holen</h2>
 <ol>
 <li><b>Am einfachsten per API:</b> Bei Bybit einen API-Schlüssel nur mit Leserechten anlegen und das Programm Krypto-Export starten (Mac, Windows, Linux). Es lädt Spot, Futures und Ein- und Auszahlungen als CSV in deinen Download-Ordner. <a href="https://github.com/sonnyblackk/krypto-steuerrechner/blob/main/docs/01-api-schluessel.md">Anleitung zum API-Schlüssel</a></li>
@@ -54,12 +54,12 @@ a{color:var(--ink)}
 </ul>
 <h2>Regeln, die der Rechner anwendet</h2>
 <table><thead><tr><th>Bereich</th><th>Österreich</th><th>Deutschland</th></tr></thead><tbody>
-<tr><td>Berechnungsmethode</td><td>gleitender Durchschnittspreis je Coin und Wallet</td><td>FIFO je Wallet</td></tr>
+<tr><td>Berechnungsmethode</td><td>gleitender Durchschnittspreis je Coin und Börse, wahlweise über alle Börsen gemeinsam</td><td>FIFO je Wallet</td></tr>
 <tr><td>Gewinne gegen Euro</td><td>27,5 % Sondersteuersatz</td><td>§ 23 EStG, steuerfrei nach 1 Jahr Haltedauer, Freigrenze 1.000 €</td></tr>
 <tr><td>Tausch Krypto gegen Krypto</td><td>steuerneutral</td><td>steuerpflichtig, Haltefrist beginnt neu</td></tr>
 <tr><td>Futures und Perpetuals</td><td>Tarif, Kennzahl 857, nicht mit Krypto-Verlusten verrechenbar</td><td>Termingeschäfte, 25 % plus Soli und ggf. Kirchensteuer</td></tr>
-<tr><td>Staking und Belohnungen</td><td>laufende Einkünfte</td><td>§ 22 Nr. 3 EStG, Freigrenze 256 €</td></tr>
-<tr><td>Ausfüllhilfe</td><td>E1kv Kennzahlen 174, 176, 857</td><td>Anlage SO, Anlage KAP</td></tr></tbody></table>
+<tr><td>Staking und Belohnungen</td><td>Staking und Airdrops: Anschaffungskosten 0 €, Steuer erst beim Verkauf. Lending und Zinsen: laufende Einkünfte, 27,5 %, Kennzahl 172</td><td>§ 22 Nr. 3 EStG, Freigrenze 256 €</td></tr>
+<tr><td>Ausfüllhilfe</td><td>E1kv Kennzahlen 172, 174, 176, 857</td><td>Anlage SO, Anlage KAP</td></tr></tbody></table>
 <p class="mut">So rechnet der Rechner. Das ist keine Steuerberatung. Für die eigene Erklärung die Ergebnisse prüfen oder eine Steuerberatung fragen.</p>
 <h2>Rechner öffnen</h2>
 <p>Kostenlos, ohne Anmeldung, Open Source. Die Dateien bleiben auf deinem Gerät, nichts wird hochgeladen.</p>

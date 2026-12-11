@@ -16,11 +16,11 @@ Kostenloser, quelloffener Rechner für die Steuer auf Krypto-Gewinne. Er wertet 
 
 | Funktion | Österreich | Deutschland |
 |---|---|---|
-| Berechnungsmethode | gleitender Durchschnittspreis je Coin und Wallet | FIFO je Wallet |
+| Berechnungsmethode | gleitender Durchschnittspreis je Coin und Börse, wahlweise über alle Börsen gemeinsam | FIFO je Wallet |
 | Krypto-Gewinne gegen Euro | 27,5 % Sondersteuersatz | § 23 EStG, steuerfrei nach 1 Jahr Haltedauer, Freigrenze 1.000 € |
 | Tausch Krypto gegen Krypto | steuerneutral | steuerpflichtig, Haltefrist beginnt neu |
 | Futures und Perpetuals | Tarif, Kennzahl 857, nicht mit Krypto-Verlusten verrechenbar | Termingeschäfte, 25 % plus Soli und ggf. Kirchensteuer |
-| Staking und Belohnungen | laufende Einkünfte | § 22 Nr. 3, Freigrenze 256 € |
+| Staking und Belohnungen | Staking und Airdrops: Anschaffungskosten 0 €, Steuer erst beim Verkauf. Lending und Zinsen: laufende Einkünfte, 27,5 %, Kennzahl 172 | § 22 Nr. 3, Freigrenze 256 € |
 | Ausfüllhilfe | E1kv Kennzahlen 174, 176, 857 | Anlage SO, Anlage KAP |
 
 Außerdem:
