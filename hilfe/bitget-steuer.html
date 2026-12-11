@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bitget Steuer: Datenexport für Österreich und Deutschland auswerten</title>
+<meta name="description" content="Bitget-Datenexport für die Krypto-Steuer: ZIP unverändert in den Rechner ziehen. Spot, Futures, Auszahlungen, Unified Account. Österreich und Deutschland, kostenlos und lokal.">
+<link rel="canonical" href="https://sonnyblackk.github.io/krypto-steuerrechner/hilfe/bitget-steuer.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Krypto-Steuerrechner">
+<meta property="og:locale" content="de_AT">
+<meta property="og:url" content="https://sonnyblackk.github.io/krypto-steuerrechner/hilfe/bitget-steuer.html">
+<meta property="og:title" content="Bitget Steuer: Datenexport für Österreich und Deutschland auswerten">
+<meta property="og:description" content="Bitget-Datenexport für die Krypto-Steuer: ZIP unverändert in den Rechner ziehen. Spot, Futures, Auszahlungen, Unified Account. Österreich und Deutschland, kostenlos und lokal.">
+<meta property="og:image" content="https://sonnyblackk.github.io/krypto-steuerrechner/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121314);--ink:light-dark(#16181d,#eceae6);--mut:light-dark(#5d6169,#a3a6ad);--line:light-dark(#d9dade,#2e3035);--red:light-dark(#c8102e,#ff6074)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:72ch;margin:0 auto;padding:clamp(20px,4vw,48px) 16px 48px;border-top:8px solid var(--red)}
+h1{font-size:clamp(26px,4vw,34px);line-height:1.15;margin:0 0 10px}
+h2{font-size:19px;margin:32px 0 8px;padding-top:16px;border-top:1.5px solid var(--ink)}
+p,li{margin:6px 0}ul,ol{padding-left:22px}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:15px}th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}th{font-weight:700}
+a{color:var(--ink)}
+.mut{color:var(--mut);font-size:14px}
+.cta{display:inline-block;margin:14px 0;padding:10px 18px;border:1.5px solid var(--ink);border-radius:6px;font-weight:700;text-decoration:none}
+.lead{font-size:18px}
+@media(max-width:560px){table{font-size:14px}}
+</style>
+</head>
+<body>
+<main>
+<p class="mut"><a href="../">← Zum Rechner</a> · <a href="./">Alle Hilfeseiten</a></p>
+<h1>Bitget-Steuer: Datenexport auswerten (Österreich und Deutschland)</h1>
+<p class="mut">Krypto-Steuerrechner Österreich und Deutschland · Stand 11.12.2026</p>
+<p class="lead">Bitget stellt einen Datenexport als ZIP bereit. Der kostenlose Krypto-Steuerrechner liest diese Datei direkt und sucht sich die nötigen Teile selbst heraus.</p>
+<h2>Export bei Bitget</h2>
+<ol>
+<li>Auf bitget.com: <b>Profil → Datenexport</b> (Export order history), Zeitraum ganzes Steuerjahr, alle Bereiche anhaken, exportieren.</li>
+<li>Die ZIP-Datei herunterladen und unverändert in den Rechner ziehen. Verwendet werden „spot order details“, „Futures transactions“, „withdrawal_records“ und die Euro-Buchungen aus „spot transactions“. Alles andere wird übersprungen.</li>
+<li><b>Unified Account:</b> Wurde dein Konto umgestellt, enthält der Export nur die Zeit davor. Die Zeit danach holst du mit dem Programm Krypto-Export per API und ziehst dessen CSV-Dateien dazu. Doppelte Ein- und Auszahlungen erkennt der Rechner an der TxID.</li>
+<li><b>Zeitzone:</b> Bitget exportiert in der Zeitzone deines Browsers. Hast du zu einer anderen Jahreszeit exportiert (Sommerzeit), in der Dateikarte auf UTC+2 stellen.</li>
+</ol>
+<h2>Was der Rechner daraus macht</h2>
+<ul>
+<li>rechnet Bonusguthaben bei Bitget-Futures heraus</li>
+<li>erkennt Transfers zwischen Börsen</li>
+<li>gleicht den berechneten Bestand mit deinen Kontoständen ab</li>
+</ul>
+<h2>Regeln, die der Rechner anwendet</h2>
+<table><thead><tr><th>Bereich</th><th>Österreich</th><th>Deutschland</th></tr></thead><tbody>
+<tr><td>Berechnungsmethode</td><td>gleitender Durchschnittspreis je Coin und Wallet</td><td>FIFO je Wallet</td></tr>
+<tr><td>Gewinne gegen Euro</td><td>27,5 % Sondersteuersatz</td><td>§ 23 EStG, steuerfrei nach 1 Jahr Haltedauer, Freigrenze 1.000 €</td></tr>
+<tr><td>Tausch Krypto gegen Krypto</td><td>steuerneutral</td><td>steuerpflichtig, Haltefrist beginnt neu</td></tr>
+<tr><td>Futures und Perpetuals</td><td>Tarif, Kennzahl 857, nicht mit Krypto-Verlusten verrechenbar</td><td>Termingeschäfte, 25 % plus Soli und ggf. Kirchensteuer</td></tr>
+<tr><td>Staking und Belohnungen</td><td>laufende Einkünfte</td><td>§ 22 Nr. 3 EStG, Freigrenze 256 €</td></tr>
+<tr><td>Ausfüllhilfe</td><td>E1kv Kennzahlen 174, 176, 857</td><td>Anlage SO, Anlage KAP</td></tr></tbody></table>
+<p class="mut">So rechnet der Rechner. Das ist keine Steuerberatung. Für die eigene Erklärung die Ergebnisse prüfen oder eine Steuerberatung fragen.</p>
+<h2>Rechner öffnen</h2>
+<p>Kostenlos, ohne Anmeldung, Open Source. Die Dateien bleiben auf deinem Gerät, nichts wird hochgeladen.</p>
+<p><a class="cta" href="../">Zum Krypto-Steuerrechner</a></p>
+<p class="mut">Hilfsrechnung, keine Steuerberatung. Ergebnisse vor dem Einreichen selbst prüfen oder von einer Steuerberatung prüfen lassen. · <a href="https://github.com/sonnyblackk/krypto-steuerrechner">Quellcode auf GitHub</a> · <a href="../offenlegung.html">Offenlegung &amp; Datenschutz</a></p>
+</main>
+</body>
+</html>
