@@ -2,7 +2,7 @@
 
 **English:** [README in English](README.en.md). Der Rechner hat oben rechts einen Umschalter DE/EN.
 
-Kostenloser, quelloffener Rechner für die Steuer auf Krypto-Gewinne. Er wertet die Exporte von **Bybit, OKX und Bitget** aus (Binance, Kraken, KuCoin und Gate als Beta über die API): Spot-Trades, Futures-Ergebnisse sowie Ein- und Auszahlungen. Alles läuft lokal auf deinem Gerät. Es gibt keinen Server, kein Konto und keine Datenweitergabe.
+Kostenloser, quelloffener Rechner für die Steuer auf Krypto-Gewinne. Er wertet die Exporte von **Bybit, OKX und Bitget** aus (Binance, Kraken, KuCoin und Gate als Beta über die API): Spot-Trades, Futures-Ergebnisse sowie Ein- und Auszahlungen. Alles läuft lokal auf deinem Gerät. Es gibt keinen Server, kein Konto und keine Datenweitergabe. Das Tool habe ich für mich gebaut. Wer für sich kocht, kann auch für mehr als einen decken.
 
 > **Keine Steuerberatung.** Der Rechner ist eine Hilfe zur Vorbereitung. Prüfe die Ergebnisse und frag bei Unklarheiten eine Steuerberaterin oder einen Steuerberater. Nutzung auf eigene Verantwortung, ohne Gewähr. Details unter [Haftungsausschluss](#haftungsausschluss).
 
